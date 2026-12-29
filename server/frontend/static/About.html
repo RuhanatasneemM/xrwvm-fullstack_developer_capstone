@@ -1,68 +1,177 @@
-<html>
+
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-  <!-- Link the style sheet here -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Best Cars Dealership</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
 </head>
-<div>
-  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
-    <div class="container-fluid">
-      <h2 style="padding-right: 5%;">Dealerships</h2>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarText">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" style="font-size: larger;" href="/about">About Us</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" href="/contact">Contact Us</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-  
-    <div class="card" style="width: 80%;margin: auto; margin-top:5%;">
-      <div class="banner" name="about-header">
-      <!-- Insert header information here -->
-      </div>
-      <div style="display: flex;flex-direction: row; margin:auto">
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person1</p>
-          <p>Person1 Title</p>
-          <p class="card-text">Some text that explains the person1 in about 2 short sentences</p>
-          <p>person1@example.com</p>
-        </div>
-      </div>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person2</p>
-          <p>Person2 Title</p>
-          <p class="card-text">Some text that explains the person2 in about 2 short sentences</p>
-          <p>person2@example.com</p>
-        </div>
-      </div>
+<body>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person3</p>
-          <p>Person3 Title</p>
-          <p class="card-text">Some text that explains the person3 in about 2 short sentences</p>
-          <p>person3@example.com</p>
-        </div>
-      </div>
-    </div>
-    </div>
-    </div>
-    
-</div>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light"
+         style="background-color: darkturquoise; min-height: 1in;">
 
+        <div class="container-fluid">
+
+            <h2 style="padding-right: 5%;">Dealerships</h2>
+
+            <div class="navbar-collapse" id="navbarText">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/about/">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact/">Contact Us</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- About Us Header -->
+    <div class="about-header"
+         style="text-align: center; padding: 40px 20px;">
+
+        <h1>About Us</h1>
+
+        <p>
+            Welcome to Best Cars dealership, home to the best cars
+            in North America. We deal in sale of domestic and
+            imported cars at reasonable prices.
+        </p>
+
+        <p>
+            Our mission is to provide high-quality vehicles,
+            transparent pricing and exceptional customer service.
+        </p>
+
+    </div>
+
+    <!-- Our Team -->
+    <div class="container mb-5">
+
+        <h2 class="text-center mb-4">Meet Our Team</h2>
+
+        <div class="row justify-content-center g-4">
+
+            <!-- Employee 1 -->
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/men/32.jpg"
+                        class="card-img-top"
+                        alt="Michael Anderson"
+                        style="height: 280px; object-fit: cover;">
+
+                    <div class="card-body text-center">
+
+                        <h4>Michael Anderson</h4>
+
+                        <h6 class="text-muted">General Manager</h6>
+
+                        <p>
+                            Oversees dealership operations,
+                            business development and customer service.
+                        </p>
+
+                        <p class="text-primary">
+                            michael@example.com
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Employee 2 -->
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/women/44.jpg"
+                        class="card-img-top"
+                        alt="Sarah Mitchell"
+                        style="height: 280px; object-fit: cover;">
+
+                    <div class="card-body text-center">
+
+                        <h4>Sarah Mitchell</h4>
+
+                        <h6 class="text-muted">Sales Manager</h6>
+
+                        <p>
+                            Helps customers find vehicles that match
+                            their preferences, lifestyle and budget.
+                        </p>
+
+                        <p class="text-primary">
+                            sarah@example.com
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Employee 3 -->
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://randomuser.me/api/portraits/men/52.jpg"
+                        class="card-img-top"
+                        alt="David Wilson"
+                        style="height: 280px; object-fit: cover;">
+
+                    <div class="card-body text-center">
+
+                        <h4>David Wilson</h4>
+
+                        <h6 class="text-muted">
+                            Customer Relations Manager
+                        </h6>
+
+                        <p>
+                            Manages customer relationships,
+                            after-sales support and customer satisfaction.
+                        </p>
+
+                        <p class="text-primary">
+                            david@example.com
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center p-3"
+            style="background-color: darkturquoise;">
+
+        <p class="mb-0">
+            &copy; Best Cars Dealership. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
 </html>
